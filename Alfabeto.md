@@ -23,7 +23,18 @@ determina la operacion resta
 ## "*" Simbolo Asterisco
 determina la operacion multiplicacion
 ## "/"
+determina la operacion divicion
 ## "%"
+determina el porcentaje 
 ## "++"
+determina el aumento automatico
 ## "--"
+determina el decremento automatico 
 
+## "--"	### Igual
+## 	### Mayor que
+## "="	### Menor que
+## ">"	### Mayor o igual que
+## "<"	### Menor o igual que
+## ">="	### Desigualdad
+## "<="	### Igualdad
