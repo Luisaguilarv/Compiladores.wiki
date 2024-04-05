@@ -22,19 +22,17 @@ determina la operacion suma
 determina la operacion resta
 ## "*" Simbolo Asterisco
 determina la operacion multiplicacion
-## "/"
+## "/" Simbolo BackSlash
 determina la operacion divicion
-## "%"
+## "%" Simbolo de porcentaje
 determina el porcentaje 
-## "++"
+## "++" Doble simbolo mas
 determina el aumento automatico
-## "--"
+## "--" Doble simbolo menos
 determina el decremento automatico 
 
-## "--"	### Igual
-## 	### Mayor que
-## "="	### Menor que
-## ">"	### Mayor o igual que
-## "<"	### Menor o igual que
-## ">="	### Desigualdad
-## "<="	### Igualdad
+## "="	 Igual
+## ">"	 Mayor que
+## "<"	 Menor que
+## ">="	 Mayor o igual que
+## "<="	 Menor o igual que
