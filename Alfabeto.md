@@ -11,3 +11,19 @@ Se especifica una expresión regular para coincidir con números enteros, permit
 ## Numeros Decimales positivos y negativos
 ### (\-|\+)?[0-9]+\.[0-9]+
 Se especifica una expresión regular para coincidir con números decimales, permitiendo un signo opcional al principio.
+
+# Operadores aritméticos
+
+## Son símbolos que se utilizan para realizar operaciones matemáticas básicas.
+
+## "+" Simbolo Mas
+determina la operacion suma 
+## "-" Simbolo Menos
+determina la operacion resta
+## "*" Simbolo Asterisco
+determina la operacion multiplicacion
+## "/"
+## "%"
+## "++"
+## "--"
+
