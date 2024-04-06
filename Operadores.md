@@ -101,4 +101,4 @@ Denota superioridad o igualdad en términos de poder, influencia o estatus en el
 if ($poder >= $otro_poder) {
 }
 
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2F4kwallpapers.com%2Fgames%2Fgta-5-grand-theft-10749.html&psig=AOvVaw0uWEgQlZToNn2Wv4E0DBpp&ust=1712475583790000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCLDynuuKrYUDFQAAAAAdAAAAABAE)
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.pxfuel.com%2Fes%2Fdesktop-wallpaper-nexbl&psig=AOvVaw0hR67FNlWQrVB8mGRM04r2&ust=1712475833005000&source=images&cd=vfe&opi=89978449&ved=2ahUKEwiepfzei62FAxUsqIQIHaXQAAUQjRx6BAgAEBY)
