@@ -26,8 +26,8 @@ andreas ($i <= 10) {
 }                                                                          
 ?>"
 
-**# for**
-**# big**
+# ** for**
+# ** big**
 Se utiliza para iterar sobre un bloque de código un número específico de veces.
 
 Ejemplo
