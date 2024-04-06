@@ -37,7 +37,7 @@ Se utilizan para comparar dos valores y determinar su relación.
 Comprueba si dos valores son iguales.
 ###  ">"	 Mayor que
 Comprueba si el primer valor es mayor que el segundo.
-### ## "<"	 Menor que
+### "<"	 Menor que
 Comprueba si el primer valor es menor que el segundo.
 ### ">="	 Mayor o igual que
 Comprueba si el primer valor es mayor o igual que el segundo.
@@ -56,6 +56,7 @@ Son símbolos utilizados para agrupar elementos en expresiones o estructuras de 
 
 ##  Signos de puntuación
 Son símbolos utilizados para organizar y estructurar el texto, indicar pausas y jerarquía gramatical.
+
 ###  "." Punto
 Se utiliza para indicar el final de una oración declarativa o imperativa. También se usa en abreviaturas.
 ###  ":" Dos puntos
@@ -82,20 +83,21 @@ Se utiliza para separar palabras, resaltar contenido y dar formato en diferentes
 ## Caracteres especiales
 Son símbolos que tienen usos específicos en la programación, como operadores, delimitadores y representación de datos.
 
-## "$" Signo de dolar 
+###  "$" Signo de dolar 
 Se utiliza como parte de nombres de variables en algunos lenguajes de programación.
-## "#" Numeral 
+###  "#" Numeral 
 utilizado para diversas funciones, como indicar un número en algunos contextos, denotar comentarios en código de programación, y en redes sociales para etiquetar o categorizar publicaciones.
-## "@" Arroba 
+### "@" Arroba 
 Se utiliza principalmente para denotar direcciones de correo electrónico, mencionar usuarios en redes sociales, identificar cuentas de usuario en línea y en algunos casos específicos en la programación.
-## "&" Ampersand 
+### "&" Ampersand 
 Se utiliza en lenguajes de marcado como HTML para denotar entidades especiales, como caracteres especiales o símbolos.
-## "/" Barra inclinada 
+### "/" Barra inclinada 
 Se utiliza para denotar división, separar elementos en una ruta de archivo o URL, o indicar un cambio de línea en algunos contextos de programación o escritura.
-## "\" Barra invertida 
+### "\" Barra invertida 
 Se utiliza como un carácter de escape para denotar caracteres especiales o secuencias de escape.
-## "|" Barra vertical 
+### "|" Barra vertical 
 Se utiliza para indicar alternativas en algunas estructuras de datos, o para separar elementos en algunas representaciones de texto.
+
 ## Operadores lógicos
 Son símbolos utilizados para realizar operaciones lógicas en valores booleanos.
 
