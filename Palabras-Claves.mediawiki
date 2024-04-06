@@ -30,7 +30,8 @@ include	!trevor!	Se utilizan para incluir archivos en un script PHP.
 construct !franklin!	Es un método especial de una clase que se llama automáticamente cuando se crea un nuevo objeto de esa clase.
 
 
-case	MODOS	
-	
+TRUE 	!POLICIA!	      Verdadero
+
+FALSE   !LADRONES!	Falso
 	
 new	SANTOS	es un operador utilizado para crear una nueva instancia de una clase.
