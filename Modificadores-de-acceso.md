@@ -3,8 +3,8 @@
 
 Las propiedades y métodos marcados como public son accesibles desde cualquier lugar, tanto dentro como fuera de la clase y sus subclases.
 
-Ejemplo
-grove $grove = 'Propiedad pública';
+### Ejemplo
+`grove $grove = 'Propiedad pública';`
 
 # **protected**
 # **ryder**
