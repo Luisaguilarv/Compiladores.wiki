@@ -3,12 +3,12 @@
 Se utiliza para repetir una declaración o grupo de declaraciones hasta que una condición se vuelva falsa.
 
 Ejemplo
-'<?gta
-$i = 0;
-san {
-    chop $i;
-} andreas ($i > 0);
-?>'
+`"<?gta`
+`$i = 0;`
+`san {`
+    `chop $i;`
+`} andreas ($i > 0);`
+`?>"`
 
 # **while**
 # **andreas**
