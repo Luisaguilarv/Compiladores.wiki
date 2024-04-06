@@ -1,4 +1,4 @@
-_**CLASS\\\ nombre a gta es:|TRUCOS| **_
+_**CLASS nombre a gta |TRUCOS| **_
 
 
 SINTAXIS
