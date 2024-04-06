@@ -69,6 +69,38 @@ la declaración de variables se refiere al proceso mediante el cual se le inform
 4. #### ["Conducir", "disparar"]
 5. #### 3
 
+# Ubicaciones
+
+## Variables
+
+1. #### Nombre ubicación
+2. #### Coordenadas Ubicación
+3. #### Descripción ubicación
+4. #### Tipo ubicación
+
+## Descripción: 
+
+1. #### El nombre de la ubicación
+2. #### Las coordenadas en el mapa del juego
+3. #### Una descripción breve de la ubicación.
+4. #### El tipo de ubicación(casa, tienda, garaje, etc.)
+
+## Tipo: 
+
+1. #### String (cadena)
+2. #### String (cadena)
+3. #### String (cadena)
+4. #### String (cadena)
+
+
+## Ejemplo de valores predeterminados:
+
+1. #### "Casa"
+2. #### (X:50, Y: 75, Z: 25)
+3. #### "Tienda de armas"
+4. #### "Tienda"
+
+
 
 
 
