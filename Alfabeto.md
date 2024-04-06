@@ -48,11 +48,17 @@ Comprueba si el primer valor es menor o igual que el segundo.
 Son símbolos utilizados para agrupar elementos en expresiones o estructuras de datos.
 
 ###  "(" Paréntesis apertura
+Se utiliza para abrir un grupo en una expresión matemática o lógica.
 ###  ")" Paréntesis cierre
+Se utiliza para cerrar un grupo abierto por un paréntesis de apertura.
 ###  "{" Llaves apertura
+Se utiliza para abrir un bloque de código en muchos lenguajes de programación.
 ###  "}" Llaves cierre
+Se utiliza para cerrar un bloque de código abierto por una llave de apertura. 
 ###  "[" Corchete apertura
+Se utiliza para abrir una lista o matriz en muchos lenguajes de programación.
 ###  "]" Corchete cierre
+Se utiliza para cerrar una lista o matriz abierta por un corchete de apertura.
 
 ##  Signos de puntuación
 Son símbolos utilizados para organizar y estructurar el texto, indicar pausas y jerarquía gramatical.
