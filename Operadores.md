@@ -1,75 +1,104 @@
 # OPERADORES ARITMÉTICOS
-## "SUMA"
-En GTA, el valor null podría representar la ausencia de un artículo o bien, lo que podría asociarse con la idea de un artículo ilegal o de contrabando que falta o que no se ha adquirido aún.
+## Suma (+) -> "recompensa"
+En el mundo de GTA, la suma puede representar la obtención de beneficios, ya sea en forma de dinero, respeto o recursos tras completar misiones o actividades criminales.
 
 ### Ejemplo
-$contrabando = null;                                     
+$recompensa = $dinero_obtenido + $respeto_ganado;                                
 
-# BOOL(TRUE)
-## "ENCENDIDO"
-En GTA, un booleano verdadero (true) podríamos asociarlo con estar activo o en funcionamiento, como cuando un sistema de seguridad está encendido y funcionando correctamente.
+## Resta(-) -> "perdida"
+La resta refleja la disminución de recursos o la pérdida de algo valioso en el juego, como dinero debido a multas, daño a propiedades o pérdida de vidas durante enfrentamientos.
 
-### EJEMPLO
-$encendido = true;
+### Ejemplo
+$perdida = $multa_policial - $dinero_en_bolsillo;
 
-# BOOL(FALSE)
-## "APAGADO"
-Un booleano falso (false) podría indicar lo contrario al booleano verdadero (true), asociándolo a GTA como cuando un sistema de seguridad está apagado o desactivado, dejando una puerta abierta para actividades criminales.
+## Multiplicación (*) -> "expansion"
+La multiplicación simboliza el crecimiento y expansión del imperio criminal del jugador, incluyendo la adquisición de propiedades, la contratación de secuaces y el aumento de influencia en la ciudad.
 
-### EJEMPLO
-$apagado = false;
+### Ejemplo
+$expansion = $propiedades_adquiridas * $influencia_aumentada;
 
-# INT
-## "DOLARES"
-Un entero (int) lo podemos representar como la cantidad de dinero en dólares que un personaje posee en el juego, lo que refleja su riqueza o poder adquisitivo.
+## Redondea (\) -> "estabilidad"
+La operación de redondeo puede representar la estabilización de la situación del jugador en el juego, quizás indicando un momento en el que se alcanza un cierto nivel de seguridad o equilibrio en sus actividades criminales.
 
-### EJEMPLO
-$dolares = 1000; 
+### Ejemplo
+$estabilidad = round($nivel_de_seguridad);
 
-# FLOAT
-## "NADAR"
-En GTA, el acto de "nadar" es una acción que implica movimiento fluido a través del agua. La relación aquí es que tanto los números de punto flotante como el acto de nadar implican fluidez, ademas de que float en español es flotar.
+## Potencia (^) -> "los_santos"
+Los Santos es una de las ciudades ficticias emblemáticas. La potencia aquí podría representar el dominio absoluto sobre la ciudad, tanto en términos de poder como de influencia criminal.
 
-### EJEMPLO
-$nadar = 2.5; 
+### Ejemplo
+$los_santos = $poder_absoluto ^ $influencia_criminal;
 
-# STRING
-## "NOMBRE_CLAVE"
+# OPERADORES DE ASIGNACIÓN
+## Igual (=) -> "delitos"
 Una cadena de caracteres (string) se puede representar como un nombre codificado o un alias utilizado por un personaje en el juego para mantener su identidad en secreto durante actividades delictivas.
 
-### EJEMPLO
+### Ejemplo
 $nombre_clave = "MrX"
 
-# ARRAY
-## "MISIONES"
-Un array es una estructura de datos que puede contener múltiples valores. Se puede utilizar para almacenar colecciones de datos relacionados. En GTA, las "misiones" son objetivos específicos que el jugador debe completar para avanzar en el juego. La relación entre estos 2 es que tanto los arrays como las misiones pueden contener múltiples elementos o tareas relacionadas.
+## Asignación (:=) -> "trabajo"
+Similar a la asignación de misiones o trabajos en el juego, donde los personajes reciben tareas específicas para llevar a cabo, ya sea robar un banco, eliminar a un objetivo o entregar un paquete.
 
 ### EJEMPLO
-$misiones = array("Robo al banco", "Asesinato del jefe rival", "Entrega de drogas");
+$trabajo := $misión_a_realizar;
 
-# OBJETC
-## "ARMA"
-Un objeto es una instancia de una clase que puede tener propiedades y métodos asociados. En GTA, un "arma" es un objeto que el jugador puede usar para defenderse o atacar a otros personajes en el juego. La relación aquí es que tanto los objetos como las armas en GTA son entidades que pueden tener propiedades y comportamientos asociados.
-
-### EJEMPLO
-class Arma { public $tipo; public $calibre;}                                                                                                                           $arma = new Arma();                                          
-$arma->tipo = "Pistola";    
-$arma->calibre = "9mm";  
-
-# CALLABLE
-## "HOSPITAL"
-Un objeto que puede ser llamado (callable) representa la capacidad de solicitar servicios de emergencia, como una ambulancia desde un hospital en el juego, para recuperarse después de sufrir daños.
+# OPERADORES LÓGICOS
+## AND -> "alianza"
+La operación lógica AND puede representar la necesidad de cooperación entre personajes o facciones en el juego para lograr ciertos objetivos criminales más grandes.
 
 ### EJEMPLO
-function solicitar_ambulancia()               
-$hospital = 'solicitar_ambulancia
+if ($aliado_1 AND $aliado_2) {
+ }  
 
-# RESOURCE
-## "ELEMENTO_ESPECIAL"
-Un recurso (resource) se puede referir a un objeto o elemento especial dentro del juego, como una llave maestra para desbloquear ciertas áreas restringidas o acceder a vehículos exclusivos.
+## OR -> "oportunidad"
+En el contexto de la operación lógica OR, los jugadores pueden enfrentarse a múltiples opciones u oportunidades en el juego, donde deben elegir entre diferentes caminos o enfoques para alcanzar sus metas criminales.
 
 ### EJEMPLO
-$elemento_especial = fopen("archivo.txt", "r")
+if ($oportunidad_1 OR $oportunidad_2) {
+}
 
+# OPERADORES DE IGUALDAD
+## Igual a (==) -> "coincidencia_critica"
+Esta operación de igualdad puede representar momentos cruciales en el juego donde la coincidencia de ciertas circunstancias es fundamental para el progreso del jugador o el desarrollo de la historia.
 
-![](https://image.cnbcfm.com/api/v1/image/101047802-v_franklin_chop_2880x1800r.jpg?v=1511971551&w=929&h=523&vtcrop=y)
+### EJEMPLO
+if ($circunstancias_criticas == $coincidencia_requerida) {
+}
+
+## No igual a (!=) -> "diversidad_criminal"
+Refleja la variación entre diferentes actividades criminales, facciones o personajes en el juego, mostrando la diversidad de opciones y enfoques disponibles para los jugadores.
+
+### EJEMPLO
+if ($personaje != $otro_personaje) {
+}
+
+# OPERADORES RELACIONALES
+## Menor que (<) -> "bajo_radar"
+Esta operación relacional puede representar situaciones en las que los jugadores intentan mantenerse discretos o pasar desapercibidos, evitando el escrutinio de la policía u otras facciones rivales.
+
+### EJEMPLO
+if ($nivel_de_atención < $umbral) {
+}
+
+## Menor o igual que (<=) -> "inferioridad_aceptada"
+Sugiere una posición subordinada o de menor importancia en comparación con otros personajes o facciones en el juego.
+
+### EJEMPLO
+if ($nivel_de_importancia <= $nivel_de_otro_personaje) {
+}
+
+## Mayor que (>) -> "sobre_radar"
+Representa una posición de mayor visibilidad o notoriedad en el mundo del crimen, donde el jugador puede estar más expuesto a la atención de la policía o a la rivalidad de otras organizaciones criminales.
+
+### EJEMPLO
+if ($nivel_de_notoriedad > $umbral) {
+}
+
+## Mayor o igual que (>=) -> "supremacia_aceptada"
+Denota superioridad o igualdad en términos de poder, influencia o estatus en el mundo criminal de GTA.
+
+### EJEMPLO
+if ($poder >= $otro_poder) {
+}
+
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.rockstargames.com%2Fes%2FVI&psig=AOvVaw1Q2mJpLmVRNaIziYKxVElE&ust=1712473761203000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCJCsnIWErYUDFQAAAAAdAAAAABAJ)
