@@ -1,3 +1,5 @@
+# PALABRAS CLAVES 
+
 echo	!chop!	Es una función fundamental que se utiliza para generar salida y mostrar contenido dinámico en el navegador web.
 
 
