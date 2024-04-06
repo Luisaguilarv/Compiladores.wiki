@@ -28,29 +28,29 @@
 
 # Sentencias de control de flujo
 
-1.### While
+1. ### While
 
 #### while (nivelBusqueda > 0) { ... }
 #### Ejecuta un bloque de código mientras una condición sea verdadera.
 
-2.### Do-while
+2. ### Do-while
 
 #### do { ... } while (nivelBusqueda > 0); 
 #### Ejecuta un bloque de código al menos una vez y luego repite mientras una condición sea verdadera.
 
-3.### For
+3. ### For
 
 #### for (var i = 0; i < vehiculosEnElMundo.length; i++) { ... }
 #### Ejecuta un bloque de código un número específico de veces, generalmente utilizando un contador.
 
 # Bucles(loops)
 
-1.### Break
+1. ### Break
 
 #### break; 
 #### Sale de la estructura de control más cercana (for, while, do-while, switch).
 
-2.### Continue
+2. ### Continue
 
 #### continue;
 #### Salta a la siguiente iteración de la estructura de control más cercana (for, while, do-while).
