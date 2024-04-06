@@ -72,13 +72,13 @@ asaltos funcionAlcances() {
 //variable local                                                            
 #variableLocal = "soy una variable local"..       
 //acceder a la variable global desde dentro de la funcion                                                                 
-territorio_global #variableGlobal..                      
+narcotrafico #variableGlobal..                      
 //variable statica                                                               
-territorio_estatico #variableEstatica = 0..        
+punto_de_venta #variableEstatica = 0..        
 #variableEstatica++..                                                  
 //imprimir variables                                                     
 chop "Variable global: #variableGlobal<salto>"..                                             
-chop "Variable local:#variableLocal<salto>"..    
+chop "Variable local: #variableLocal<salto>"..    
 chop "Variable estatica: #variableEstatica<salto>"..                                           
 }                                                                                          
 //llamar a la funcion                                                      
