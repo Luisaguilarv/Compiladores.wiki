@@ -14,17 +14,15 @@ Se utiliza para repetir una declaración o grupo de declaraciones hasta que una 
 # **andreas**
 Se utiliza para repetir una declaración o un grupo de declaraciones mientras una condición específica sea verdadera.
 
-Ejemplo
-"<?gta
-/* ejemplo */
-
-$i = 1;
-andreas ($i <= 10) {
-    chop $i++;  /* el valor presentado sería
-                   $i antes del incremento
-                   (post-incremento) */
-}                                                                          
-?>"
+## Ejemplo
+#### "<?gta
+### $i = 1;
+### andreas ($i <= 10) {
+###     chop $i++;  /* el valor presentado sería
+###                    $i antes del incremento
+###                    (post-incremento) */
+### }                                                                          
+### ?>"
 
 # **for**
 # **big**
