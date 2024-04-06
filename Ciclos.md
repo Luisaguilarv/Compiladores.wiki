@@ -1,14 +1,14 @@
-### # **do while**
+# **do while**
 # **san andreas**
 Se utiliza para repetir una declaración o grupo de declaraciones hasta que una condición se vuelva falsa.
 
-### Ejemplo
-`"<?gta`
-`$i = 0;`
-`san {`
-    `chop $i;`
-`} andreas ($i > 0);`
-`?>"`
+## Ejemplo
+### "<?gta
+### $i = 0;
+### san {
+###     chop $i;
+### } andreas ($i > 0);
+### ?>
 
 # **while**
 # **andreas**
