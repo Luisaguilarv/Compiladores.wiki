@@ -26,7 +26,7 @@
 #### default: ... break; 
 #### Define un bloque de código que se ejecutará si no se cumple ningún caso en un switch.
 
-# Sentencias de control de flujo
+# Bucles(loops)
 
 1. ### While
 
@@ -43,7 +43,7 @@
 #### for (var i = 0; i < vehiculosEnElMundo.length; i++) { ... }
 #### Ejecuta un bloque de código un número específico de veces, generalmente utilizando un contador.
 
-# Bucles(loops)
+# Sentencias de control de flujo
 
 1. ### Break
 
