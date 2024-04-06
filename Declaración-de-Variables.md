@@ -37,13 +37,38 @@ la declaración de variables se refiere al proceso mediante el cual se le inform
 
 # Personajes
 
-## Variables: 
+## Variables
 
-1. #### Modelo Vehículo
-2. #### Color Vehículo
-3. #### Posición Vehículo
-4. #### Estado Vehículo
-5. #### Propiedad Vehículo
+1. #### Nombre Personaje
+2. #### Salud Personaje
+3. #### Dinero personaje
+4. #### Habilidades personaje
+5. #### Nivel búsqueda
+
+## Descripción: 
+
+1. #### El nombre del personaje
+2. #### La cantidad de salud del personaje
+3. #### La cantidad de dinero que tiene el personaje.
+4. #### Las habilidades o atributos del personaje.
+5. #### El nivel de búsqueda actual del personaje por parte de la policía en el juego.
+
+## Tipo: 
+
+1. #### String (cadena)
+2. #### Integer
+3. #### Decimal
+4. #### Lista <String>
+5. #### Integer
+
+## Ejemplo de valores predeterminados:
+
+1. #### "Jhon"
+2. #### 100
+3. #### 1000.5
+4. #### ["Conducir", "disparar"]
+5. #### 3
+
 
 
 
