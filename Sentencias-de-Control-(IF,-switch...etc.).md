@@ -1,4 +1,4 @@
-#Las "sentencias de control" son estructuras de programación que permiten controlar el flujo de ejecución de un programa. Estas sentencias determinan qué instrucciones se ejecutarán y en qué orden, dependiendo de ciertas condiciones o criterios establecidos por el programador
+### Las "sentencias de control" son estructuras de programación que permiten controlar el flujo de ejecución de un programa. Estas sentencias determinan qué instrucciones se ejecutarán y en qué orden, dependiendo de ciertas condiciones o criterios establecidos por el programador
 
 # Sentencias condicionales
 
