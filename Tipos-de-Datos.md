@@ -72,8 +72,7 @@ Un recurso (resource) se puede referir a un objeto o elemento especial dentro de
 $elemento_especial = fopen("archivo.txt", "r")
 
 
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.lavanguardia.com%2Fandro4all%2Fjuegos%2Fcuando-saldra-gta-v-de-forma-oficial-para-android-2021-02-26&psig=AOvVaw1Q2mJpLmVRNaIziYKxVElE&ust=1712473761203000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCJCsnIWErYUDFQAAAAAdAAAAABAY)
-
+![](https://4kwallpapers.com/images/walls/thumbs_3t/10749.jpg)
 
 
 
