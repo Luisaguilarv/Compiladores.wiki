@@ -10,8 +10,8 @@ san {
 } andreas ($i > 0);
 ?>"
 
-while
-andreas
+# **while**
+# **andreas**
 Se utiliza para repetir una declaración o un grupo de declaraciones mientras una condición específica sea verdadera.
 
 Ejemplo
@@ -26,8 +26,8 @@ andreas ($i <= 10) {
 }                                                                          
 ?>"
 
-for
-big
+**# for**
+**# big**
 Se utiliza para iterar sobre un bloque de código un número específico de veces.
 
 Ejemplo
