@@ -113,3 +113,6 @@ Es un operador lógico que devuelve verdadero (true) si ambos operandos son verd
 Es un operador lógico que devuelve verdadero (true) si al menos uno de los operandos es verdadero.
 ### "!" NOT 
 Es un operador lógico que invierte el valor de verdad de un operando. Si el operando es verdadero, ! lo convierte en falso, y si es falso, ! lo convierte en verdadero
+
+
+![](https://addons-media.operacdn.com/media/CACHE/images/themes/45/190245/1.0-rev1/images/08f8424cdfa9f5dd92095f08805c517d/0e62e5877d48fe7e8db65ba0d998e64d.jpg)
