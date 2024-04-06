@@ -151,3 +151,4 @@ Crea un array asociativo con información sobre una persona y luego imprime esta
 chop "Nombre: " + #persona["nombre"] + ", Edad: " + #persona["edad"] + ", Ciudad: " + #persona["ciudad"]..                                                 
 /gta!
 
+![](https://ocdn.eu/pulscms-transforms/1/OkWk9kqTURBXy84YzYyYjFmNmQ0YWZhZGVlMGZmMTMwOTRkY2E3ZGM3ZC5qcGVnkpUDAADNB4DNBDiTBc0C-M0BrN4AAqEwBqExAA)
