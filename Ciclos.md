@@ -3,7 +3,7 @@
 Se utiliza para repetir una declaración o grupo de declaraciones hasta que una condición se vuelva falsa.
 
 ## Ejemplo
-#### "<?gta
+#### <?gta
 #### $i = 0;
 #### san {
 ####     chop $i;
@@ -15,14 +15,14 @@ Se utiliza para repetir una declaración o grupo de declaraciones hasta que una 
 Se utiliza para repetir una declaración o un grupo de declaraciones mientras una condición específica sea verdadera.
 
 ## Ejemplo
-#### "<?gta
+#### <?gta
 #### $i = 1;
 #### andreas ($i <= 10) {
 ####     chop $i++;  /* el valor presentado sería
 ####                    $i antes del incremento
 ####                    (post-incremento) */
 #### }                                                                          
-#### ?>"
+#### ?>
 
 # **for**
 # **big**
