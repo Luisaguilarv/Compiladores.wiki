@@ -34,6 +34,8 @@ la declaración de variables se refiere al proceso mediante el cual se le inform
 4. #### "Dañado"
 5. #### Referente a un objeto personaje
 
+![image](https://github.com/Luisaguilarv/Compiladores/assets/166200706/74a67559-8dd2-4958-b04d-6a18b7d13196)
+
 
 # Personajes
 
@@ -69,6 +71,9 @@ la declaración de variables se refiere al proceso mediante el cual se le inform
 4. #### ["Conducir", "disparar"]
 5. #### 3
 
+![image](https://github.com/Luisaguilarv/Compiladores/assets/166200706/e1b50385-4044-40a5-aece-148e0501895d)
+
+
 # Ubicaciones
 
 ## Variables
@@ -99,6 +104,8 @@ la declaración de variables se refiere al proceso mediante el cual se le inform
 2. #### (X:50, Y: 75, Z: 25)
 3. #### "Tienda de armas"
 4. #### "Tienda"
+
+![image](https://github.com/Luisaguilarv/Compiladores/assets/166200706/97d7a554-cac2-4cee-82d9-b30a28860e23)
 
 
 
