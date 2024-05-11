@@ -6,9 +6,11 @@ Para incluir un comentario de una sola línea en GTA, se utiliza el doble slash 
 Ejemplo:
 
 ¡gta
+
 // Esto es un comentario de una sola línea en GTA
 
 #variable = 10.. // Asignación de valor a la variable
+
 /gta!
 
 # Comentarios para varias líneas
@@ -17,11 +19,19 @@ Para incluir un comentario que abarque varias líneas en GTA, se utiliza la secu
 Ejemplo:
 
 ¡gta
+
 /*
+
 Este es un comentario
+
 que abarca varias líneas
+
 en GTA. Puede incluir
+
 múltiples explicaciones o detalles.
+
 */
+
 #numero = 5.. // Asignación de valor a la variable
+
 /gta!
