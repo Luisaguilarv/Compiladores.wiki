@@ -87,13 +87,7 @@
 
 ----
 
-	
-{{{echo	   chop}}} imprimir en consola.
-
-
-----
-
-	
+		
 {{{if	   emboscada}}} se utiliza oara ejecutar un bloque de codigo si se cumple una condicion.
 
 
