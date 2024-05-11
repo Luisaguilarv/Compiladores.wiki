@@ -7,6 +7,7 @@ Ejemplo:
 
 ¡gta
 // Esto es un comentario de una sola línea en GTA
+
 #variable = 10.. // Asignación de valor a la variable
 /gta!
 
