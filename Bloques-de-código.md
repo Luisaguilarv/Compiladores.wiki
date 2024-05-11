@@ -29,7 +29,7 @@ Calcula la suma de los números del 1 al 5 utilizando una función llamada sumaH
  }                                                                                                                                                                                             policia #suma..                                                                                                                                                                }                                                                                                                                                                                                     //uso de la funcion                                                                                                                                                            chop sumaHasta(5)  //salida: 15 (1+2+3+4+5)                                                                                                        
 /gta!
 
-# Función que imprime los número del 1 al $n con el ciclo andreas (while)
+# Función que imprime los número del 1 al #n con el ciclo andreas (while)
 Imprime los números del 1 al 5 en formato de cadena separados por espacios. La función se llama con el argumento 5 para imprimir los primeros cinco números naturales.
 
 ¡gta                                                                                   
