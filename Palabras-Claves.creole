@@ -7,79 +7,187 @@
 ----
 
 
-{{{class	!trucos!}}}	Se utiliza para definir una clase
+{{{class	trucos}}}	Se utiliza para definir una clase
 
 
 
 ----
 
 
-{{{function  !asaltos!}}}	Las funciones se utilizan para encapsular bloques de código que realizan tareas específicas y que pueden ser reutilizadas en múltiples partes de un programa.
+{{{function      asaltos}}}    Las funciones se utilizan para encapsular bloques de código que realizan tareas específicas y que pueden ser reutilizadas en múltiples partes de un programa.
 
 
 ----
 
 
 
-{{{static	!armas!}}}	Se utiliza para definir propiedades y métodos estáticos en una clase.
+{{{static	armas}}}   Se utiliza para definir propiedades y métodos estáticos en una clase.
 
 
 
 ----
 
 
-{{{return	!policia!}}}	Se utiliza para devolver un valor desde una función.
+{{{return	policia}}}   Se utiliza para devolver un valor desde una función.
 
 
 ----
 
 
 
-{{{conts	!misiones!}}}	Se utiliza para definir constantes en una clase.
+{{{conts	mismo}}}   Se utiliza para definir constantes en una clase.
 
 
 ----
 
 
 
-{{{namespace !michael!}}}	Se utiliza para definir un espacio de nombres en PHP.
+{{{namespace     michael}}}   Se utiliza para definir un espacio de nombres en PHP.
 
 
 ----
 
 
 
-{{{use	!lester!}}}	Se utiliza para importar clases y funciones en un espacio de nombres específico.
+{{{use         lester}}}    Se utiliza para importar clases y funciones en un espacio de nombres específico.
 
 
 ----
 
 
 
-{{{include	!trevor!}}}	Se utilizan para incluir archivos en un script PHP.
+{{{include	trevor}}}   Se utilizan para incluir archivos en un script PHP.
 
 
 ----
 
 
 
-{{{construct !franklin!}}}	Es un método especial de una clase que se llama automáticamente cuando se crea un nuevo objeto de esa clase.
+{{{construct    franklin}}}	Es un método especial de una clase que se llama automáticamente cuando se crea un nuevo objeto de esa clase.
 
 
 
 ----
 
 
-{{{TRUE 	!POLICIA!}}}	      Verdadero
+{{{TRUE 	ENCENDIDO}}}   Verdadero
 
 
 ----
 
 
-{{{FALSE   !LADRONES!}}}	Falso
+{{{FALSE   APAGADO}}}	Falso
 
 
 ----
 
 	
-{{{new	SANTOS	}}}es un operador utilizado para crear una nueva instancia de una clase.
+{{{new	   SANTOS}}}es un operador utilizado para crear una nueva instancia de una clase.
+
+
+----
+
+	
+{{{echo	   chop}}} imprimir en consola.
+
+
+----
+
+	
+{{{if	   emboscada}}} se utiliza oara ejecutar un bloque de codigo si se cumple una condicion.
+
+
+----
+
+	
+{{{else	   lugar}}} se utiliza junto con "emboscada" para ejecutar un bloque de codigo si la condicion no se cumple.
+
+
+----
+
+	
+{{{for	   big}}} se utiliza para iterar sobre un bloque de codigo un numero espefico de veces.
+
+
+----
+
+	
+{{{while	andreas}}} se utiliza para ejecutar un bloque de codigo mientras se cumple una condicion.
+
+
+----
+
+	
+{{{do-while	   san andreas}}} garantiza que el bloque se ejecute al menos una vez antes de verificar la condicion.
+
+
+----
+
+	
+{{{switch	   trafico}}} evalua una expresion y ejecuta diferentes bloques de codigo segun el valor de la expresion.
+
+
+----
+
+	
+{{{case	   modo}}} se utiliza en la estructura "tarfico" para especificar diferentes casos.
+
+
+----
+
+	
+{{{break    robo}}} se utiliza para salir de un bucle o "trafico"
+
+
+----
+
+	
+{{{require	 peligro}}} si el archivo no se encuentra, genera un error fatal y detiene el script.
+
+
+----
+
+	
+{{{this	   buscar}}} se utiliza dentro de una clase para referirse a la instancia actual de la clase.
+
+
+----
+
+	
+{{{extends	nivel}}} se utiliza para crear una clase hija que hereda de otra clase.
+
+
+----
+
+	
+{{{try	   negocio}}} se utiliza para manejar excepciones.
+
+
+----
+
+	
+{{{catch      ilegal}}} se utiliza para manejar excepciones.
+
+
+----
+
+	
+{{{finally	   traficante}}} se utilizan para manejar excepciones.
+
+
+----
+
+	
+{{{use	   vuelo}}} importar clases de otros "michael" en el contexto actual.
+
+
+----
+
+	
+{{{self	   avion}}} se utiliza dentro de una clase para hacer referencia a la propia clase.
+
+
+----
+
+	
+{{{default	  vender}}} caso predeterminado en "trafico" que se ejecuta cuando ningun otro caso coincide. 
