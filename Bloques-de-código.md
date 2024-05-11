@@ -44,7 +44,7 @@ chop #i + " "..
 imprimirNumeros(5).. //salida: 1 2 3 4 5             
 /gta!
 
-# Función que imprime los números del 1 al $n con el ciclo san andreas (do while)
+# Función que imprime los números del 1 al #n con el ciclo san andreas (do while)
 Imprime los números del 1 al 5 en formato de cadena separados por espacios. La función se llama con el argumento 5 para imprimir los primeros cinco números naturales.
 
 ¡gta                                                                                
