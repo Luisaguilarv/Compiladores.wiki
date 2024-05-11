@@ -13,7 +13,7 @@ Las propiedades y métodos marcados como public son accesibles desde cualquier l
 
 
 SINTAXIS=
-grove $grove = 'Propiedad pública';
+grove #grove = 'Propiedad pública'..
 
 ***
 
@@ -22,7 +22,7 @@ _**protected  nombre a gta |ryder|**_
 Las propiedades y métodos marcados como protected son accesibles solo dentro de la clase que los define y dentro de las clases que heredan de esa clase.
 
 SINTAXIS=
-ryder $ryder = 'Propiedad protegida';
+ryder #ryder = 'Propiedad protegida'..
 
 ***
 _**Private  nombre a gta |fort|**_
@@ -30,7 +30,7 @@ _**Private  nombre a gta |fort|**_
 Las propiedades y métodos marcados como private son accesibles solo dentro de la clase que los define. No se pueden acceder desde fuera de la clase, ni siquiera desde las subclases.
 
 SINTAXIS=
-fort $fort = 'Propiedad privada';
+fort #fort = 'Propiedad privada'..
 
 ***
 
@@ -38,7 +38,7 @@ _**construc nombre a gta |franklin|**_
 
 Es un método especial de una clase que se llama automáticamente cuando se crea un nuevo objeto de esa clase.
 SINTAXIS=
-// Constructor de la clase Persona public function __franklin($nombre, $edad) { $this->nombre = $nombre; $this->edad = $edad; echo "Se ha creado un nuevo objeto Persona con nombre $nombre y edad $edad.<br>"; }
+// Constructor de la clase Persona public function __franklin(#nombre, #edad) { #buscar^nombre = #nombre# #buscar^edad = #edad.. chop "Se ha creado un nuevo objeto Persona con nombre #nombre y edad #edad<salto>".. }
 
 ***
 
@@ -48,7 +48,7 @@ una instancia se refiere a un objeto creado a partir de una clase. Cuando creas 
 
 SINTAXIS=
 "// Creación de una instancia (objeto) de la clase Persona
-$persona1 = santos Persona(""Juan"", 30);"
+#persona1 = santos Persona(""Juan"", 30).."
 
 
 
