@@ -2,7 +2,9 @@ En GTA, para abrir y cerrar comentarios de una sola línea y comentarios de vari
 
 # Comentarios de una sola línea
 Para incluir un comentario de una sola línea en GTA, se utiliza el doble slash (//) seguido del texto del comentario. Este tipo de comentario es útil para añadir explicaciones breves o notas en una sola línea de código.
+
 Ejemplo:
+
 ¡gta
 // Esto es un comentario de una sola línea en GTA
 #variable = 10.. // Asignación de valor a la variable
@@ -10,7 +12,9 @@ Ejemplo:
 
 # Comentarios para varias líneas
 Para incluir un comentario que abarque varias líneas en GTA, se utiliza la secuencia /* para abrir el comentario y */ para cerrarlo. Esto permite al programador escribir comentarios extensos que ocupen varias líneas.
+
 Ejemplo:
+
 ¡gta
 /*
 Este es un comentario
